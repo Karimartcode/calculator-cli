@@ -1,3 +1,5 @@
+import math
+
 def add(a, b):
     return a + b
 
@@ -24,3 +26,9 @@ def modulo(a, b):
     if b == 0:
         return None
     return a % b
+
+
+def sqrt(a):
+    if a < 0:
+        return None
+    return math.sqrt(a)
