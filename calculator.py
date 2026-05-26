@@ -32,3 +32,12 @@ def sqrt(a):
     if a < 0:
         return None
     return math.sqrt(a)
+
+
+def factorial(n):
+    if n < 0:
+        return None
+    result = 1
+    for i in range(1, int(n) + 1):
+        result *= i
+    return result
