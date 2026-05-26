@@ -41,3 +41,7 @@ def factorial(n):
     for i in range(1, int(n) + 1):
         result *= i
     return result
+
+
+def percentage(a, b):
+    return (a * b) / 100
